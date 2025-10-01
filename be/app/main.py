@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from schema import graphql_app as graphql_router
+from .schema import graphql_app as graphql_router
 
 app = FastAPI()
 

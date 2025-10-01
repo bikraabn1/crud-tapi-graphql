@@ -1,0 +1,4 @@
+# Core Web
+fastapi
+uvicorn[standard]
+strawberry-graphql

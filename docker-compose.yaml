@@ -1,0 +1,18 @@
+version : '3.8'
+
+services: 
+  backend: 
+    build : ./be
+    container_name: be_sial
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./be:/app
+  
+  frontend:
+    build : ./fe
+    container_name: fe_sial
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
